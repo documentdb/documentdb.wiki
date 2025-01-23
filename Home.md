@@ -22,26 +22,6 @@ The project comprises two primary components, which work together to support doc
     - C/C++ (From Microsoft)
     - Remote Development
 
-### Building DocumentDB with Visual Studio Code (Recommended)
-
-1. Clone the DocumentDB repo:
-    ```bash
-    git clone https://github.com/microsoft/documentdb.git
-    ```
-2. Build & deploy the binaries:
-    ```bash
-    make 
-    sudo make install
-    ```
-3. Run `start_oss_server.sh` to initialize the DocumentDB server and manage dependencies:
-    ```bash
-    ./scripts/start_oss_server.sh
-    ```
-4. Connect to `psql` shell:
-    ```bash
-    psql -p 9712 -h localhost -d postgres
-    ```
-
 ### Building DocumentDB with Docker
 
 1. Clone the DocumentDB repo:

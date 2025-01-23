@@ -1,4 +1,4 @@
-# Welcome to the DocumentDB Wiki
+# Welcome to the DocumentDB Wiki!
 
 ## Introduction
 

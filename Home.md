@@ -73,4 +73,4 @@ The project comprises two primary components, which work together to support doc
 
 ## Functions
 
-For detailed information on the available functions, please refer to the [Functions](Functions.md) page.
+For detailed information on the available functions, please refer to the [Functions](Functions) page.

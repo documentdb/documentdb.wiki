@@ -1,7 +1,5 @@
 # DocumentDB Wiki
 
-## [Home](Home)
-
 ## Components
 - [pg_documentdb_core](Components#pg_documentdb_core)
 - [pg_documentdb](Components#pg_documentdb)

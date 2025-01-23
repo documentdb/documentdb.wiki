@@ -48,7 +48,7 @@ This function retrieves the first page of an aggregate cursor.
 
 ### Syntax
 ```sql
-documentdb_api aggregate_cursor_first_page(database text, commandSpec documentdb_core.bson, cursorId int8 DEFAULT 0)
+documentdb_api.aggregate_cursor_first_page(database text, commandSpec documentdb_core.bson, cursorId int8 DEFAULT 0)
 ```
 
 ### Parameters
@@ -69,7 +69,7 @@ This function performs a count query on the specified database.
 
 ### Syntax
 ```sql
-documentdb_api count_query(database text, countSpec documentdb_core.bson)
+documentdb_api.count_query(database text, countSpec documentdb_core.bson)
 ```
 
 ### Parameters
@@ -86,7 +86,7 @@ This function retrieves more results from a cursor.
 
 ### Syntax
 ```sql
-documentdb_api cursor_get_more(database text, getMoreSpec documentdb_core.bson, continuationSpec documentdb_core.bson)
+documentdb_api.cursor_get_more(database text, getMoreSpec documentdb_core.bson, continuationSpec documentdb_core.bson)
 ```
 
 ### Parameters
@@ -105,7 +105,7 @@ This function deletes documents from the specified database.
 
 ### Syntax
 ```sql
-documentdb_api delete(p_database_name text, p_delete documentdb_core.bson, p_insert_documents documentdb_core.bsonsequence DEFAULT NULL, p_transaction_id text DEFAULT NULL)
+documentdb_api.delete(p_database_name text, p_delete documentdb_core.bson, p_insert_documents documentdb_core.bsonsequence DEFAULT NULL, p_transaction_id text DEFAULT NULL)
 ```
 
 ### Parameters
@@ -125,7 +125,7 @@ This function performs a distinct query on the specified database.
 
 ### Syntax
 ```sql
-documentdb_api distinct_query(database text, distinctSpec documentdb_core.bson)
+documentdb_api.distinct_query(database text, distinctSpec documentdb_core.bson)
 ```
 
 ### Parameters
@@ -142,7 +142,7 @@ This function finds and modifies documents in the specified database.
 
 ### Syntax
 ```sql
-documentdb_api find_and_modify(p_database_name text, p_message documentdb_core.bson, p_transaction_id text DEFAULT NULL)
+documentdb_api.find_and_modify(p_database_name text, p_message documentdb_core.bson, p_transaction_id text DEFAULT NULL)
 ```
 
 ### Parameters
@@ -161,7 +161,7 @@ This function retrieves the first page of a find cursor.
 
 ### Syntax
 ```sql
-documentdb_api find_cursor_first_page(database text, commandSpec documentdb_core.bson, cursorId int8 DEFAULT 0)
+documentdb_api.find_cursor_first_page(database text, commandSpec documentdb_core.bson, cursorId int8 DEFAULT 0)
 ```
 
 ### Parameters
@@ -182,7 +182,7 @@ This function inserts documents into the specified database.
 
 ### Syntax
 ```sql
-documentdb_api insert(p_database_name text, p_insert documentdb_core.bson, p_insert_documents documentdb_core.bsonsequence DEFAULT NULL, p_transaction_id text DEFAULT NULL)
+documentdb_api.insert(p_database_name text, p_insert documentdb_core.bson, p_insert_documents documentdb_core.bsonsequence DEFAULT NULL, p_transaction_id text DEFAULT NULL)
 ```
 
 ### Parameters
@@ -202,7 +202,7 @@ This function inserts a single document into the specified database.
 
 ### Syntax
 ```sql
-documentdb_api insert_one(p_database_name text, p_collection_name text, p_document documentdb_core.bson, p_transaction_id text DEFAULT NULL)
+documentdb_api.insert_one(p_database_name text, p_collection_name text, p_document documentdb_core.bson, p_transaction_id text DEFAULT NULL)
 ```
 
 ### Parameters
@@ -221,7 +221,7 @@ This function retrieves the first page of a list collections cursor.
 
 ### Syntax
 ```sql
-documentdb_api list_collections_cursor_first_page(database text, commandSpec documentdb_core.bson, cursorId int8 DEFAULT 0)
+documentdb_api.list_collections_cursor_first_page(database text, commandSpec documentdb_core.bson, cursorId int8 DEFAULT 0)
 ```
 
 ### Parameters
@@ -242,7 +242,7 @@ This function retrieves the first page of a list indexes cursor.
 
 ### Syntax
 ```sql
-documentdb_api list_indexes_cursor_first_page(database text, commandSpec documentdb_core.bson, cursorId int8 DEFAULT 0)
+documentdb_api.list_indexes_cursor_first_page(database text, commandSpec documentdb_core.bson, cursorId int8 DEFAULT 0)
 ```
 
 ### Parameters
@@ -263,7 +263,7 @@ This function updates documents in the specified database.
 
 ### Syntax
 ```sql
-documentdb_api update(p_database_name text, p_update documentdb_core.bson, p_insert_documents documentdb_core.bsonsequence DEFAULT NULL, p_transaction_id text DEFAULT NULL)
+documentdb_api.update(p_database_name text, p_update documentdb_core.bson, p_insert_documents documentdb_core.bsonsequence DEFAULT NULL, p_transaction_id text DEFAULT NULL)
 ```
 
 ### Parameters
@@ -285,7 +285,7 @@ This function modifies a collection.
 
 ### Syntax
 ```sql
-documentdb_api coll_mod(p_database_name text, p_collection_name text, p_spec documentdb_core.bson)
+documentdb_api.coll_mod(p_database_name text, p_collection_name text, p_spec documentdb_core.bson)
 ```
 
 ### Parameters
@@ -303,7 +303,7 @@ This function creates a new collection.
 
 ### Syntax
 ```sql
-documentdb_api create_collection(p_database_name text, p_collection_name text)
+documentdb_api.create_collection(p_database_name text, p_collection_name text)
 ```
 
 ### Parameters
@@ -320,7 +320,7 @@ This function creates a new collection view.
 
 ### Syntax
 ```sql
-documentdb_api create_collection_view(dbname text, createSpec documentdb_core.bson)
+documentdb_api.create_collection_view(dbname text, createSpec documentdb_core.bson)
 ```
 
 ### Parameters
@@ -337,7 +337,7 @@ This function drops a collection.
 
 ### Syntax
 ```sql
-documentdb_api drop_collection(p_database_name text, p_collection_name text, p_write_concern documentdb_core.bson DEFAULT null, p_collection_uuid uuid DEFAULT null, p_track_changes bool DEFAULT true)
+documentdb_api.drop_collection(p_database_name text, p_collection_name text, p_write_concern documentdb_core.bson DEFAULT null, p_collection_uuid uuid DEFAULT null, p_track_changes bool DEFAULT true)
 ```
 
 ### Parameters
@@ -357,7 +357,7 @@ This function drops a database.
 
 ### Syntax
 ```sql
-documentdb_api drop_database(p_database_name text, p_write_concern documentdb_core.bson DEFAULT null)
+documentdb_api.drop_database(p_database_name text, p_write_concern documentdb_core.bson DEFAULT null)
 ```
 
 ### Parameters
@@ -374,7 +374,7 @@ This function renames a collection.
 
 ### Syntax
 ```sql
-documentdb_api rename_collection(p_database_name text, p_collection_name text, p_target_name text, p_drop_target bool DEFAULT false)
+documentdb_api.rename_collection(p_database_name text, p_collection_name text, p_target_name text, p_drop_target bool DEFAULT false)
 ```
 
 ### Parameters
@@ -393,7 +393,7 @@ This function shards a collection.
 
 ### Syntax
 ```sql
-documentdb_api shard_collection(p_database_name text, p_collection_name text, p_shard_key documentdb_core.bson, p_is_reshard bool DEFAULT true)
+documentdb_api.shard_collection(p_database_name text, p_collection_name text, p_shard_key documentdb_core.bson, p_is_reshard bool DEFAULT true)
 ```
 
 ### Parameters
@@ -414,7 +414,7 @@ This function creates a new user.
 
 ### Syntax
 ```sql
-documentdb_api create_user(p_spec documentdb_core.bson)
+documentdb_api.create_user(p_spec documentdb_core.bson)
 ```
 
 ### Parameters
@@ -430,7 +430,7 @@ This function drops a user.
 
 ### Syntax
 ```sql
-documentdb_api drop_user(p_spec documentdb_core.bson)
+documentdb_api.drop_user(p_spec documentdb_core.bson)
 ```
 
 ### Parameters
@@ -446,7 +446,7 @@ This function updates a user.
 
 ### Syntax
 ```sql
-documentdb_api update_user(p_spec documentdb_core.bson)
+documentdb_api.update_user(p_spec documentdb_core.bson)
 ```
 
 ### Parameters
@@ -462,7 +462,7 @@ This function retrieves information about users.
 
 ### Syntax
 ```sql
-documentdb_api users_info(p_spec documentdb_core.bson)
+documentdb_api.users_info(p_spec documentdb_core.bson)
 ```
 
 ### Parameters
@@ -480,7 +480,7 @@ This function retrieves the extended version of the binary.
 
 ### Syntax
 ```sql
-documentdb_api binary_extended_version()
+documentdb_api.binary_extended_version()
 ```
 
 ### Returns
@@ -493,7 +493,7 @@ This function retrieves the version of the binary.
 
 ### Syntax
 ```sql
-documentdb_api binary_version()
+documentdb_api.binary_version()
 ```
 
 ### Returns

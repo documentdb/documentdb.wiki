@@ -5,6 +5,7 @@
 - [pg_documentdb](Components#pg_documentdb)
 
 ## Get Started
+- [Join the DocumentDB Discord channel!](https://aka.ms/documentdb_discord)
 - [Pre-requisites](Home#pre-requisites)
 - [Building DocumentDB with Visual Studio Code](Home#building-documentdb-with-visual-studio-code-recommended)
 - [Building DocumentDB with Docker](Home#building-documentdb-with-docker)

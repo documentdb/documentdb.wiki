@@ -17,7 +17,6 @@ The project comprises two primary components, which work together to support doc
 
 - Ensure [Docker](https://docs.docker.com/engine/install/) is installed on your system.
 - For contributing to either of the extensions:
-  - Ensure you have WSL 2.0 (Windows only).
   - VSCode with extensions:
     - C/C++ (From Microsoft)
     - Remote Development

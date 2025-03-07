@@ -52,10 +52,6 @@ Learn more by visiting the [Components](Components) page.
     psql -p 9712 -h localhost -d postgres
     ```
 
-### Vector Search
-
-Learn how to perform vector searches with DocumentDB by visiting the [Vector Search](VectorSearch) page.
-
 ## Functions
 
 For detailed information on the available functions, please refer to the [Functions](Functions) page.

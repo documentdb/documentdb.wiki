@@ -9,6 +9,7 @@
 - [Pre-requisites](Home#pre-requisites)
 - [Building DocumentDB with Visual Studio Code](Home#building-documentdb-with-visual-studio-code-recommended)
 - [Building DocumentDB with Docker](Home#building-documentdb-with-docker)
+- [Vector Search](VectorSearch)
 
 ## Functions
 - [CRUD Functions](Functions#crud-functions)
@@ -23,3 +24,8 @@
 - [Pull Requests](Contributing#pull-requests)
 - [Suggestions](Contributing#suggestions)
 - [Discussion Etiquette](Contributing#discussion-etiquette)
+
+## Vector Search
+- [What is a Vector Store?](VectorSearch#what-is-a-vector-store)
+- [Performing Vector Similarity Search](VectorSearch#performing-vector-similarity-search)
+- [Examples](VectorSearch#examples)

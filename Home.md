@@ -11,6 +11,8 @@ The project comprises two primary components, which work together to support doc
 - **pg_documentdb_core**: PostgreSQL extension introducing BSON datatype support and operations for native Postgres.
 - **pg_documentdb**: The public API surface for DocumentDB providing CRUD functionality on documents in the store.
 
+Learn more by visiting the [Components](Components) page.
+
 ## Get Started
 
 ### Pre-requisites
@@ -49,6 +51,10 @@ The project comprises two primary components, which work together to support doc
     ```bash
     psql -p 9712 -h localhost -d postgres
     ```
+
+### Vector Search
+
+Learn how to perform vector searches with DocumentDB by visiting the [Vector Search](VectorSearch) page.
 
 ## Functions
 

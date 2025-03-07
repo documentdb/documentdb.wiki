@@ -24,8 +24,3 @@
 - [Pull Requests](Contributing#pull-requests)
 - [Suggestions](Contributing#suggestions)
 - [Discussion Etiquette](Contributing#discussion-etiquette)
-
-## Vector Search
-- [What is a Vector Store?](VectorSearch#what-is-a-vector-store)
-- [Performing Vector Similarity Search](VectorSearch#performing-vector-similarity-search)
-- [Examples](VectorSearch#examples)

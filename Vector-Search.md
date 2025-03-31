@@ -1,0 +1,1 @@
+DocumentDB supports vector search.

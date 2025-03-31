@@ -9,7 +9,7 @@
 - [Pre-requisites](Home#pre-requisites)
 - [Building DocumentDB with Visual Studio Code](Home#building-documentdb-with-visual-studio-code-recommended)
 - [Building DocumentDB with Docker](Home#building-documentdb-with-docker)
-- [Vector Search](VectorSearch)
+- [Vector Search](Vector-Search)
 
 ## Functions
 - [CRUD Functions](Functions#crud-functions)

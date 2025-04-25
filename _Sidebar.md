@@ -10,6 +10,7 @@
 - [Building DocumentDB with Visual Studio Code](Home#building-documentdb-with-visual-studio-code-recommended)
 - [Building DocumentDB with Docker](Home#building-documentdb-with-docker)
 - [Vector Search](Vector-Search)
+- [Regression Tests Guide](Regression Tests Guide)
 
 ## Functions
 - [CRUD Functions](Functions#crud-functions)

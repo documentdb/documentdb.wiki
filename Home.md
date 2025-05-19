@@ -1,5 +1,7 @@
 # Welcome to the DocumentDB Wiki!
 
+> 📚 **Official Documentation:** [https://microsoft.github.io/documentdb/](https://microsoft.github.io/documentdb/)
+
 ## Introduction
 
 `DocumentDB` offers a native implementation of document-oriented NoSQL database, enabling seamless CRUD operations on BSON data types within a PostgreSQL framework. Beyond basic operations, DocumentDB empowers you to execute complex workloads, including full-text searches, geospatial queries, and vector embeddings on your dataset, delivering robust functionality and flexibility for diverse data management needs.

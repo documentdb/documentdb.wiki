@@ -1,6 +1,6 @@
 # Welcome to the DocumentDB Wiki!
 
-> 📚 **Official Documentation:** [https://microsoft.github.io/documentdb/](https://microsoft.github.io/documentdb/)
+> 📚 **Official Documentation:** <a href="https://microsoft.github.io/documentdb/" target="_blank">https://microsoft.github.io/documentdb/</a>
 
 ## Introduction
 

@@ -2,7 +2,7 @@ Thank you for your interest in contributing to DocumentDB. There are several way
 
 # Asking Questions
 
-[Join us on Discord](https://discord.gg/WXUrVbnt4n) to engage directly with our team and the community with any questions you may have. Our channel inside the Microsoft OSS server is not only a place for immediate assistance but also a hub for discussing project updates, upcoming features, and technical challenges. We host regular meetings where team members and contributors can interact directly to ask questions, share feedback, and discuss their ideas in real time. 
+[Join us on Discord](https://discord.gg/vH7bYu524D) to engage directly with our team and the community with any questions you may have. Our server is not only a place for immediate assistance but also a hub for discussing project updates, upcoming features, and technical challenges. We host regular meetings where team members and contributors can interact directly to ask questions, share feedback, and discuss their ideas in real time. 
 
 # Reporting Issues
 
@@ -39,8 +39,6 @@ For those looking to contribute code, whether for bug fixes or new features, ple
 
 # Pull Requests
 
-Before a pull request is accepted, you will need to sign a [Contributor License Agreement (CLA)](https://cla.opensource.microsoft.com/), an automated process that is triggered by a bot and only needed once. If you have previously signed the CLA, the status check turns green instantly. If you are yet to sign the CLA, a comment is added with more information and instructions on how to sign the CLA.
-
 For the smoothest and fastest turnaround time, we request that a single pull request be created along with a link to a previously created issue describing the bug or feature request.
 
 Wherever applicable, pull requests should contain tests.
@@ -55,7 +53,7 @@ We’re keen to hear your feedback on the future of DocumentDB. Feature Requests
 
 * Description of a few scenarios that will help test and validate this feature
 
-For even quicker engagement and real-time discussions about your feature ideas, join our [Discord channel](https://discord.gg/WXUrVbnt4n). Our team and community members are actively available to provide feedback, answer questions, and collaborate on refining your suggestions before they are formally submitted through the issue tracker. 
+For even quicker engagement and real-time discussions about your feature ideas, join our [Discord channel](https://discord.gg/vH7bYu524D). Our team and community members are actively available to provide feedback, answer questions, and collaborate on refining your suggestions before they are formally submitted through the issue tracker. 
 
 # Discussion Etiquette
 

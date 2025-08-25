@@ -30,9 +30,9 @@ Learn more by visiting the [Components](Components) page.
 ### Building DocumentDB with Docker
 
 1. Pull the DocumentDB Image
-```bash
-docker pull ghcr.io/microsoft/documentdb/documentdb-local:latest
-```
+    ```bash
+    docker pull ghcr.io/microsoft/documentdb/documentdb-local:latest
+    ```
 2. Run the Image as a container:
     ```bash
     docker run -v $(pwd):/home/documentdb/code -it documentdb /bin/bash 

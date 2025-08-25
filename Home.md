@@ -33,24 +33,30 @@ Learn more by visiting the [Components](Components) page.
     ```bash
     docker pull ghcr.io/microsoft/documentdb/documentdb-local:latest
     ```
-2. Run the Image as a container:
+
+2. Tag the Image (Optional but Recommended)
     ```bash
-    docker run -v $(pwd):/home/documentdb/code -it documentdb /bin/bash 
-    cd code
+    docker tag ghcr.io/microsoft/documentdb/documentdb-local:latest documentdb
     ```
-3. Build & Deploy the binaries:
+
+3. Run DocumentDB Container
     ```bash
-    make 
-    sudo make install
+    docker run -dt -p 10260:10260 \
+      -e USERNAME=YourUsername \
+      -e PASSWORD=YourPassword \
+      --name documentdb-container \
+      documentdb
     ```
-4. Run `start_oss_server.sh` to initialize the DocumentDB server and manage dependencies:
+Important Notes:
+- Replace `YourUsername` and `YourPassword` with your desired credentials
+- The port `10260` can be changed if needed
+- The `-dt` flags run the container in detached mode (background)
+
+4. Verify the Container is Running
     ```bash
-    ./scripts/start_oss_server.sh
+    docker ps
     ```
-6. Connect to `psql` shell:
-    ```bash
-    psql -p 9712 -h localhost -d postgres
-    ```
+You should see your `documentdb-container` in the list of running containers.
 
 ## Functions
 

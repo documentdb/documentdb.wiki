@@ -1,8 +1,8 @@
 # Welcome to the DocumentDB Wiki!
 
-> **Documentation:** <a href="https://github.com/documentdb/docs/" target="_blank">https://github.com/documentdb/docs/</a>
-> **Website:** <a href="https://documentdb.io" target="_blank">https://documentdb.io</a>
-> **Discord:** <a href="https://discord.gg/vH7bYu524D" target="_blank">https://discord.gg/vH7bYu524D</a>
+> * **Documentation:** <a href="https://github.com/documentdb/docs/" target="_blank">https://github.com/documentdb/docs/</a>
+> * **Website:** <a href="https://documentdb.io" target="_blank">https://documentdb.io</a>
+> * **Discord:** <a href="https://discord.gg/vH7bYu524D" target="_blank">https://discord.gg/vH7bYu524D</a>
 
 ## Introduction
 

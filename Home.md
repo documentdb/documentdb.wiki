@@ -29,25 +29,21 @@ Learn more by visiting the [Components](Components) page.
 
 ### Building DocumentDB with Docker
 
-1. Clone the DocumentDB repo:
-    ```bash
-    git clone https://github.com/microsoft/documentdb.git
-    ```
-2. Create the docker image:
-    ```bash
-    docker build . -f .devcontainer/Dockerfile -t documentdb 
-    ```
-3. Run the Image as a container:
+1. Pull the DocumentDB Image
+```bash
+docker pull ghcr.io/microsoft/documentdb/documentdb-local:latest
+```
+2. Run the Image as a container:
     ```bash
     docker run -v $(pwd):/home/documentdb/code -it documentdb /bin/bash 
     cd code
     ```
-4. Build & Deploy the binaries:
+3. Build & Deploy the binaries:
     ```bash
     make 
     sudo make install
     ```
-5. Run `start_oss_server.sh` to initialize the DocumentDB server and manage dependencies:
+4. Run `start_oss_server.sh` to initialize the DocumentDB server and manage dependencies:
     ```bash
     ./scripts/start_oss_server.sh
     ```
